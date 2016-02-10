@@ -36,6 +36,6 @@
 
 | Method        | Endpoint           | Function  | Summary
 | ------------- |:-------------:| -----:|-----:|
-| `POST` | /signin | loginController.signin |
-| `POST` | /signup |   loginController.signup  | 
-| `POST` | /logout |   loginController.logout  | 
+| `POST` | /signin | loginController.signin | Sign In Function|
+| `POST` | /signup |   loginController.signup  | Sign Up Function|
+| `POST` | /logout |   loginController.logout  | Log Out Function|
