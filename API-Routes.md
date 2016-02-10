@@ -26,11 +26,11 @@
 
 | Method        | Endpoint           | Function  | Summary
 | ------------- |:-------------:| -----:|-----:|
-| `GET` | /tags | resourceController.getTags |
-| `GET` | /user/:user |   userController.getUser  | 
-| `GET` | /userlike/:user |   userController.getLikes  | 
-| `GET` | /userDislike/:user |   userController.getDislikes  | 
-| `POST` | /getRec |   resourceController.getRec  | 
+| `GET` | /tags | resourceController.getTags | Get all tags |
+| `GET` | /user/:user |   userController.getUser  | Get a Users data |
+| `GET` | /userlike/:user |   userController.getLikes  | Get Likes for a user|
+| `GET` | /userDislike/:user |   userController.getDislikes  | Get dislikes for a user |
+| `POST` | /getRec |   resourceController.getRec  | Get recommendations for a user|
 
 ## Sign In
 
