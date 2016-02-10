@@ -1,31 +1,31 @@
 # API ROUTES
 
 ### Elastic Search 
-| Method        | Endpoint           | Function  |
-| ------------- |:-------------:| -----:|
-| `GET`| /suggest/:input | elastic.getSuggestions |
-| `POST` | /create |   elastic.addDocument  |
+| Method        | Endpoint           | Function  | Summary
+| ------------- |:-------------:| -----:|-----:|
+| `GET`| /suggest/:input | elastic.getSuggestions | Get request to the elastic server to get episodes from database |
+| `POST` | /create |   elastic.addDocument  | |
 
 
 ## Resource(Shows) / Episodes / Tags
 
-| Method        | Endpoint           | Function  |
-| ------------- |:-------------:| -----:|
-| `POST` | /insert | resourceController.insertResource |
-| `POST` | /getResource |   resourceController.getResource  | 
-| `POST` | /likeResource |   userResourceController.likeResource  | 
-| `POST` | /dislikeResource |   userResourceController.dislikeResource  | 
-| `POST` | /resourceHistory |   userResourceController.markAsSeen  | 
-| `POST` | /removeRelationship |   userResourceController.removeRelationship  | 
-| `POST` | /insertEp |   resourceController.insertEpisode  | 
-| `POST` | /editEp |   resourceController.editEpisode  |
-| `GET` | /tags |   resourceController.getTags  |   
+| Method        | Endpoint           | Function  | Summary
+| ------------- |:-------------:| -----:|-----:|
+| `POST` | /insert | resourceController.insertResource | Add Show to database|
+| `POST` | /getResource |   resourceController.getResource  | Get an episode based on either tag or episode query|  
+| `POST` | /likeResource |   userResourceController.likeResource  | Create a like relationship between the user and a episode |
+| `POST` | /dislikeResource |   userResourceController.dislikeResource  | Create a dislike relationship between the user and a episode |
+| `POST` | /resourceHistory |   userResourceController.markAsSeen  | Create a has seen relationship between user and episode|
+| `POST` | /removeRelationship |   userResourceController.removeRelationship  | Delete all relatinships between a user and episode|
+| `POST` | /insertEp |   resourceController.insertEpisode  | Add episode into database, tied to a show|
+| `POST` | /editEp |   resourceController.editEpisode  | Edit properties of episode (deprecated)|
+| `GET` | /tags |   resourceController.getTags  | Get tags for a show |
 
 
 ## User
 
-| Method        | Endpoint           | Function  |
-| ------------- |:-------------:| -----:|
+| Method        | Endpoint           | Function  | Summary
+| ------------- |:-------------:| -----:|-----:|
 | `GET` | /tags | resourceController.getTags |
 | `GET` | /user/:user |   userController.getUser  | 
 | `GET` | /userlike/:user |   userController.getLikes  | 
@@ -34,8 +34,8 @@
 
 ## Sign In
 
-| Method        | Endpoint           | Function  |
-| ------------- |:-------------:| -----:|
+| Method        | Endpoint           | Function  | Summary
+| ------------- |:-------------:| -----:|-----:|
 | `POST` | /signin | loginController.signin |
 | `POST` | /signup |   loginController.signup  | 
 | `POST` | /logout |   loginController.logout  | 
