@@ -7,7 +7,7 @@
 | `POST` | /create |   elastic.addDocument  |
 
 
-## Resource(Shows) / Episodes
+## Resource(Shows) / Episodes / Tags
 
 | Method        | Endpoint           | Function  |
 | ------------- |:-------------:| -----:|
@@ -18,4 +18,24 @@
 | `POST` | /resourceHistory |   userResourceController.markAsSeen  | 
 | `POST` | /removeRelationship |   userResourceController.removeRelationship  | 
 | `POST` | /insertEp |   resourceController.insertEpisode  | 
-| `POST` | /editEp |   resourceController.editEpisode  |   
+| `POST` | /editEp |   resourceController.editEpisode  |
+| `GET` | /tags |   resourceController.getTags  |   
+
+
+## User
+
+| Method        | Endpoint           | Function  |
+| ------------- |:-------------:| -----:|
+| `GET` | /tags | resourceController.getTags |
+| `GET` | /user/:user |   userController.getUser  | 
+| `GET` | /userlike/:user |   userController.getLikes  | 
+| `GET` | /userDislike/:user |   userController.getDislikes  | 
+| `POST` | /getRec |   resourceController.getRec  | 
+
+## Sign In
+
+| Method        | Endpoint           | Function  |
+| ------------- |:-------------:| -----:|
+| `POST` | /signin | loginController.signin |
+| `POST` | /signup |   loginController.signup  | 
+| `POST` | /logout |   loginController.logout  | 
